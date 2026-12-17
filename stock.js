@@ -1,0 +1,1 @@
+function consumeStock(items,id){return items.filter(x=>x.id!==id)}if(typeof module!=="undefined")module.exports=consumeStock;
